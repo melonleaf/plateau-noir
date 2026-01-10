@@ -1367,3 +1367,15 @@
     sprite: Clothing/Uniforms/Jumpsuit/familiar_garbs.rsi
   - type: Clothing
     sprite: Clothing/Uniforms/Jumpsuit/familiar_garbs.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformScienceTeam
+  name: science team shirt and pants
+  description: The standard for any professional blacksite researcher with a degree.
+  components:
+  - type: Sprite
+    sprite: Clothing/Uniforms/Jumpsuit/science_team.rsi
+  - type: Clothing
+    sprite: Clothing/Uniforms/Jumpsuit/science_team.rsi
+
